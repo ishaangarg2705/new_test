@@ -7,4 +7,4 @@ pokemon = input("Enter a Pokemon name: ")
 try:
     print(df.loc[pokemon])
 except KeyError:
-    print(pokemon + " not found")
+    print(pokemon + " not found hi") 
